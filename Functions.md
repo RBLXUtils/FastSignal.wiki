@@ -25,6 +25,11 @@ This function will fire all functions, unless one function is found, on which it
 
 This can be useful for "BeforeSave" type of stuff.
 
+
+#### `:Destroy()`
+
+Will destroy and "garbage collect" and disconnect all connections.
+
 ### Connection functions
 
 #### `:Disconnect()`
