@@ -11,20 +11,11 @@ This will connect a function to the signal in question.
 
 #### `:Wait()`
 
-Will yield until the Signal has been fired, or until the Signal has been destroyed.
+Will yield until the Signal has been fired, <strikethrough> or until the Signal has been destroyed. </strikethrough>
 
 #### `:Fire(...)`
 
 Fires all current connections to a Signal.
-
-#### `:FireNoYield(...)`
-
-`:FireNoYield()` is special and works similarly to `:Fire()`.
-
-This function will fire all functions, unless one function is found, on which it yields. If a function yields, it will error out. This is not a problem with `:Fire()`.
-
-This can be useful for "BeforeSave" type of stuff.
-
 
 #### `:Destroy()`
 
